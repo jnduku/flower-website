@@ -1,0 +1,168 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #fff;
+  color: #333;
+  padding: 10px;
+}
+
+a {
+  text-decoration: none;
+  color: #333;
+}
+
+h1,
+h2,
+h3 {
+  margin-bottom: 10px;
+  text-align: center; /* CENTER HEADINGS */
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #f7e6f9; /* light floral tone */
+  position: sticky;
+  top: 0;
+}
+
+.navbar .logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #8a2be2;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: #8a2be2;
+}
+
+/* Center the entire form */
+.form {
+  max-width: 700px;
+  width: 100%;
+  margin: 0 auto; /* THIS CENTERS EVERYTHING */
+}
+
+/* GRID LAYOUT */
+.wrapper-div {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.wrapper-div.textarea,
+.wrapper-div.button {
+  grid-template-columns: 1fr;
+}
+
+/* INPUT WRAPPER */
+.div-input {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+/* LABELS STYLING — BOLD + UPPERCASE */
+.div-input label,
+.wrapper-div.textarea label {
+  font-weight: bold;
+  text-transform: uppercase; /* <-- YOUR REQUEST */
+  margin-bottom: 5px;
+}
+
+/* INPUT AND TEXTAREA FIELDS */
+.div-input input,
+.wrapper-div.textarea textarea {
+  padding: 10px 7px;
+  font-size: 16px;
+  border-radius: 7px;
+  border: 1px solid #777;
+}
+
+/* BUTTON (CENTERED BUT STILL SPANS FULL WIDTH IF YOU WANT) */
+.wrapper-div.button {
+  display: flex;
+  justify-content: center;
+}
+
+.form-button {
+  width: 100%;
+  padding: 12px 0;
+  background: #007bff; /* Strong blue */
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+  text-transform: uppercase;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* Hover effect */
+.form-button:hover {
+  background: #0056c2;
+  transform: translateY(-2px);
+}
+
+/* Press/click effect */
+.form-button:active {
+  background: #003d8a;
+  transform: scale(0.98);
+}
+/* NAVIGATION BAR */
+.navbar {
+  width: 100%;
+  padding: 15px 20px;
+  background: #f5f5f5;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ddd;
+}
+
+.nav-logo {
+  font-size: 22px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li a {
+  font-size: 16px;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #333;
+  transition: 0.3s ease;
+}
+
+/* Hover effect */
+.nav-links li a:hover {
+  color: #007bff;
+}
